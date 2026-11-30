@@ -1,0 +1,44 @@
+Package: spellr
+Title: Snaps, Spells and Stretches in Daily Weather Records
+Version: 0.1.0
+Authors@R: c(
+    person("Kim", "Bridges", email = "kim.bridges@gmail.com", role = c("aut", "cre")),
+    person("Claude", role = "aut", comment = "Anthropic; collaborative development"))
+Description: Tools for reading the scale between weather and climate. Read daily
+    station records from NOAA GHCN-Daily; turn the everyday words snap, spell and
+    stretch into operations, each measured against its own baseline; find dry
+    spells five different ways (strict run, gap tolerance, hysteresis, window
+    total and a two-state hidden Markov model) and map where they disagree;
+    test whether a station move shows in a record; compare two gauges; set
+    this year against the envelope of past years; and read hurricane tracks
+    and tide gauges against their thresholds.
+    Companion to the document 'Spells, Stretches and Snaps'.
+License: MIT + file LICENSE
+URL: https://github.com/kimbridges/spellr
+BugReports: https://github.com/kimbridges/spellr/issues
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.1)
+Imports:
+    ggplot2,
+    grDevices,
+    patchwork,
+    stats,
+    tools,
+    utils
+Suggests:
+    dplR,
+    ggrepel,
+    jsonlite,
+    ragg,
+    rayshader,
+    rgl,
+    rnaturalearth,
+    rnaturalearthdata,
+    sf,
+    terra,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
